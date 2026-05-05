@@ -1,4 +1,3 @@
-
 class Bank {
     
     public void transferUang(int jumlah, String rekeningTujuan) {
